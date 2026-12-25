@@ -38,6 +38,51 @@ My interests span the full data workflow: preparing datasets, building pipelines
 
 ## Featured Projects
 
+<a href="https://browserpool.sharmajai.com">
+  <img src="assets/browserpool/social-preview.png" width="100%" alt="BrowserPool: 'Keep enough browsers ready. Stop paying for the rest.' After a surge, the ordinary autoscaler holds 56 spare browsers and BrowserPool holds 9" />
+</a>
+
+### [BrowserPool](https://browserpool.sharmajai.com) &nbsp;·&nbsp; live at browserpool.sharmajai.com
+
+**Can predicting demand beat reacting to it?** AI agents and online tools run on real browsers in the
+cloud, which take seconds to start. Too few spares and customers wait; too many and the money is wasted.
+BrowserPool is a **machine learning infrastructure** project: an autoscaler that forecasts demand and
+decides how many browsers to keep ready. In a locked final test on simulated demand, it cut avoidable cost
+by **36.6%** on sudden surges (**6.3%** off the whole bill) against the best ordinary autoscaler. On smooth
+demand it made almost no difference, and that is reported too.
+
+<p>
+  <a href="https://browserpool.sharmajai.com"><img src="https://img.shields.io/badge/Live%20site-browserpool.sharmajai.com-ff8146?style=flat-square&labelColor=121418" alt="Live site" /></a>
+  &nbsp;
+  <a href="https://browserpool.sharmajai.com/docs/index.html"><img src="https://img.shields.io/badge/Documentation-reports%20%26%20design-16324f?style=flat-square" alt="Documentation" /></a>
+  &nbsp;
+  <a href="https://github.com/jai0812/browserpool"><img src="https://img.shields.io/badge/Source-browserpool-30363d?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://browserpool.sharmajai.com/#how"><img src="assets/browserpool/system-design.png" alt="System design: demand, the forecaster, guard and autoscaler that run every 15 seconds, and the evidence they produce" /></a>
+      <br/><sub><b>The system.</b> A forecaster, a safety guard and an autoscaler make one decision every 15 seconds.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://browserpool.sharmajai.com/#results"><img src="assets/browserpool/results.png" alt="Change in avoidable cost by demand pattern, from 36.6% lower on random surges to 4.7% higher on clustered bursts" /></a>
+      <br/><sub><b>The results.</b> Where forecasting helped, where it didn't, and where it cost more.</sub>
+    </td>
+  </tr>
+</table>
+
+| | What I built |
+| :--- | :--- |
+| **Simulation** | An event-driven browser-pool simulator with exact cost tracking, checked against queueing theory and 48,000 random workloads |
+| **Machine learning** | Demand forecasts 15 to 120 seconds ahead, retrained daily, with leakage tests and a fallback when a forecast can't be trusted |
+| **Evaluation** | Equally tuned baselines, a written plan, ten locked seeds opened once, confidence intervals, and a check of 11 changed assumptions |
+| **Product** | An interactive website, local API, Prometheus and Grafana dashboard, three reports and 341 automated tests |
+
+<sub>Python · LightGBM · scikit-learn · FastAPI · Prometheus · Grafana · Playwright · JavaScript</sub>
+
+<br/>
+
 <a href="https://jobs.sharmajai.com">
   <img src="assets/job-portal/thumbnail.png" width="100%" alt="SharmaJai Job Portal: jobs from employers' own career sites, minutes after they're posted, shown on a split-flap departures board" />
 </a>
@@ -135,6 +180,12 @@ margin, and the Green Line loss is reported as measured.
 | **Finance & Analytics** | Exploring financial datasets, market trends, and decision-focused analysis |
 
 ## Research & Projects
+
+**Machine Learning · Infrastructure**
+
+BrowserPool: a predictive autoscaler for pools of single-use cloud browsers, compared with tuned ordinary autoscalers in simulation.
+
+[Open the live site ↗](https://browserpool.sharmajai.com) &nbsp;·&nbsp; [Read the code and results ↗](https://github.com/jai0812/browserpool)
 
 **Machine Learning · Transit · Uncertainty**
 
